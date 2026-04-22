@@ -1,0 +1,14 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "admin",
+  "description": "Admin console window — Root Admin only. Real gating happens in the Rust admin_cmd handlers: valid session + privileged_reauth within 5 min + RootAdmin role.",
+  "windows": ["admin"],
+  "permissions": [
+    "core:default",
+    "core:app:allow-version",
+    "core:app:allow-name",
+    "core:event:allow-listen",
+    "core:event:allow-unlisten",
+    "core:window:allow-close"
+  ]
+}

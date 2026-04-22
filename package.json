@@ -1,0 +1,25 @@
+{
+  "name": "j14-pccl",
+  "private": true,
+  "version": "0.1.0",
+  "description": "J14 Pre-Commercial Control Layer — Tauri 2 hardened launcher shell",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit",
+    "preview": "vite preview",
+    "tauri": "tauri",
+    "tauri:dev": "tauri dev",
+    "tauri:build": "tauri build",
+    "lint:caps": "cargo tauri permissions check"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2.1.1"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.1.0",
+    "typescript": "^5.5.3",
+    "vite": "^5.4.8"
+  }
+}

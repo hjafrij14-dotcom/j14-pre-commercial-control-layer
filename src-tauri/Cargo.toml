@@ -1,0 +1,62 @@
+[package]
+name = "j14-pccl"
+version = "0.1.0"
+description = "J14 Pre-Commercial Control Layer"
+authors = ["J14"]
+edition = "2021"
+rust-version = "1.77"
+
+[lib]
+name = "j14_pccl_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+# Tauri core only — NO extra plugins wired by default. Any plugin added below
+# MUST be justified and reflected in RELEASE-HARDENING.md and the capability files.
+tauri = { version = "2", features = ["devtools"] }
+
+# Auth / crypto
+argon2 = { version = "0.5", features = ["std"] }
+zeroize = { version = "1.8", features = ["zeroize_derive"] }
+subtle = "2.6"
+rand = "0.8"
+getrandom = "0.2"
+hmac = "0.12"
+sha2 = "0.10"
+sha1 = "0.10"
+aes-gcm = { version = "0.10", features = ["aes", "std"] }
+base32 = "0.5"
+
+# OS keychain for the master key (encrypts long-lived app secrets at rest)
+keyring = "3"
+
+# Persistence
+rusqlite = { version = "0.32", features = ["bundled"] }
+
+# Serde
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+# Errors / time / logging
+thiserror = "1"
+time = { version = "0.3", features = ["serde", "formatting", "parsing"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter", "fmt"] }
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "sync", "time"] }
+uuid = { version = "1", features = ["v4", "serde"] }
+
+[dev-dependencies]
+tempfile = "3"
+
+[features]
+default = []
+
+[profile.release]
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = "symbols"
+opt-level = "s"

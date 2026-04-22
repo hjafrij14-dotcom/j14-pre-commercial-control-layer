@@ -1,0 +1,14 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "publish",
+  "description": "Publish window for Super User. Rust handlers additionally verify the SuperUser/RootAdmin role and the pre-approval signature before allowing publish.",
+  "windows": ["publish"],
+  "permissions": [
+    "core:default",
+    "core:app:allow-version",
+    "core:app:allow-name",
+    "core:event:allow-listen",
+    "core:event:allow-unlisten",
+    "core:window:allow-close"
+  ]
+}

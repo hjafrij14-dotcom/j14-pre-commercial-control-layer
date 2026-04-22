@@ -1,0 +1,14 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "shell",
+  "description": "Post-auth shell window. Users see the service catalogue launcher here. Allowed to request module launches; NOT allowed to manage users, destinations, publish, or access the filesystem/shell directly. Everything the UI does is via invoke() to a backend command that re-checks session + RBAC.",
+  "windows": ["shell", "module-*"],
+  "permissions": [
+    "core:default",
+    "core:app:allow-version",
+    "core:app:allow-name",
+    "core:event:allow-listen",
+    "core:event:allow-unlisten",
+    "core:window:allow-close"
+  ]
+}

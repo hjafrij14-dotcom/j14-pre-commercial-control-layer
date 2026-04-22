@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>J14 Service Catalogue</title>
+  <style>
+    body{margin:0;padding:32px;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+         background:linear-gradient(135deg,#0f172a 0%,#1e1b4b 100%);color:#e2e8f0;min-height:100vh}
+    h1{margin:0 0 6px 0}
+    .sub{color:#94a3b8;margin:0 0 24px 0}
+    .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+    .card{background:#1e293b;border:1px solid #334155;border-radius:12px;padding:16px}
+    .muted{color:#94a3b8;font-size:13px}
+    .tag{display:inline-block;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700;
+         background:rgba(99,102,241,.2);color:#a5b4fc;text-transform:uppercase;letter-spacing:.04em}
+  </style>
+</head>
+<body>
+  <h1>J14 Service Catalogue</h1>
+  <p class="sub">Approved services visible to your role. This view is the launcher surface only; all privileged actions pass through the control layer.</p>
+  <div class="grid">
+    <div class="card">
+      <div class="tag">Access</div>
+      <h3 style="margin:8px 0 4px 0">Access Manager</h3>
+      <div class="muted">Assign USERIDs and roles across downstream applications; exports per-app JSON configs.</div>
+    </div>
+    <div class="card">
+      <div class="tag">Ops</div>
+      <h3 style="margin:8px 0 4px 0">Intelligent Operations</h3>
+      <div class="muted">Operational telemetry and incident dashboards.</div>
+    </div>
+    <div class="card">
+      <div class="tag">Delivery</div>
+      <h3 style="margin:8px 0 4px 0">Agentic Software Factory</h3>
+      <div class="muted">Project scaffolding and automated build pipelines.</div>
+    </div>
+    <div class="card">
+      <div class="tag">Services</div>
+      <h3 style="margin:8px 0 4px 0">ERA Services</h3>
+      <div class="muted">Shared enterprise services catalogue.</div>
+    </div>
+  </div>
+</body>
+</html>

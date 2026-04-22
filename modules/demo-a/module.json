@@ -1,0 +1,10 @@
+{
+  "id": "demo-a",
+  "display_name": "Demo A",
+  "entry": "modules/demo-a/index.html",
+  "preview_entry": "modules/demo-a/preview.html",
+  "required_entitlement": "module.launch.approved",
+  "roles": ["User", "SuperUser", "RootAdmin"],
+  "user_preview": true,
+  "restricted": false
+}

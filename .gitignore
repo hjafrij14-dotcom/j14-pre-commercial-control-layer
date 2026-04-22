@@ -1,0 +1,29 @@
+/node_modules
+/dist
+/dist-ssr
+*.local
+
+# Tauri
+/src-tauri/target
+/src-tauri/gen
+/src-tauri/WixTools
+
+# App data (never commit)
+/data/
+*.db
+*.db-wal
+*.db-shm
+/audit.log
+recovery.json
+
+# Local env / config
+.env
+.env.*
+config.json
+!config.example.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

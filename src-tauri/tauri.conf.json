@@ -1,0 +1,64 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "J14 Pre-Commercial Control Layer",
+  "version": "0.1.0",
+  "identifier": "com.j14.pccl",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "beforeBuildCommand": "npm run build",
+    "devUrl": "http://127.0.0.1:1420",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "withGlobalTauri": false,
+    "macOSPrivateApi": false,
+    "security": {
+      "csp": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' ipc: http://ipc.localhost; object-src 'none'; base-uri 'self'; frame-ancestors 'none'",
+      "dangerousDisableAssetCspModification": false,
+      "freezePrototype": true,
+      "pattern": { "use": "brownfield" }
+    },
+    "windows": [
+      {
+        "label": "login",
+        "title": "J14 Pre-Commercial Control Layer",
+        "url": "index.html",
+        "width": 520,
+        "height": 640,
+        "resizable": false,
+        "center": true,
+        "visible": true,
+        "decorations": true,
+        "focus": true,
+        "contentProtected": true,
+        "dragDropEnabled": false
+      }
+    ]
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.png"
+    ],
+    "createUpdaterArtifacts": false,
+    "category": "Productivity",
+    "copyright": "© J14",
+    "shortDescription": "Hardened pre-commercial launcher",
+    "longDescription": "Tauri 2 launcher shell with RBAC, audit, and entitlement-based module launch control.",
+    "macOS": {
+      "minimumSystemVersion": "12.0"
+    },
+    "windows": {
+      "allowDowngrades": false
+    },
+    "linux": {
+      "deb": { "depends": [] },
+      "rpm": {}
+    }
+  },
+  "plugins": {}
+}

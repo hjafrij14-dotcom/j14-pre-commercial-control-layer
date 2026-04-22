@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>J14 Pre-Commercial Control Layer</title>
+  <link rel="stylesheet" href="/src/styles.css" />
+</head>
+<body>
+  <div class="shell">
+    <aside class="side">
+      <div class="brand">J14<br/>Pre-Commercial<br/>Control Layer</div>
+      <button class="nav-btn active" data-view="launcher">Launcher</button>
+      <button class="nav-btn" data-view="admin"   id="nav_admin">Admin</button>
+      <button class="nav-btn" data-view="publish" id="nav_publish">Publish</button>
+      <button class="nav-btn" data-view="account">Account</button>
+      <div class="who" id="who"></div>
+      <button class="btn secondary" id="logout" style="margin-top:8px">Sign out</button>
+    </aside>
+    <main class="main" id="main"></main>
+  </div>
+  <script type="module" src="/src/shell.ts"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "id": "catalogue",
+  "display_name": "Service Catalogue",
+  "entry": "modules/catalogue/index.html",
+  "preview_entry": "modules/catalogue/index.html",
+  "required_entitlement": "catalogue.view",
+  "roles": ["User", "SuperUser", "RootAdmin"],
+  "user_preview": true,
+  "restricted": false
+}
