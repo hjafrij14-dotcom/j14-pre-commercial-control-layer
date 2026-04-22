@@ -77,3 +77,4 @@ cargo test
 - `SECURITY.md` — what the app promises, what it does not, threat model.
 - `RELEASE-HARDENING.md` — signing, notarisation, updater, distribution hardening.
 - `ADMIN-OPERATIONS.md` — bootstrap, user/role ops, key rotation, break-glass recovery.
+# j14-pre-commercial-control-layer
