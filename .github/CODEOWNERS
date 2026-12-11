@@ -1,0 +1,9 @@
+# Tier 1 paths under FA-53 (three tiers of pull request, ruled 11 December 2026).
+# A pull request that changes any path below needs the Founder's review, enforced by the
+# ruleset "tier 1 · Founder reviews code-owned paths" (code-owner review, zero other approvals).
+# Every other path is tier 2 or tier 3 and merges through the j14-agents App on its checks.
+# This file is itself tier 1.
+
+/CODEOWNERS                  @hjafrij14-dotcom
+/.github/                    @hjafrij14-dotcom
+/.githooks/                  @hjafrij14-dotcom
