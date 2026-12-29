@@ -1,10 +1,21 @@
 name: CI
 
+# Founder policy of 29 December 2026, in force from 1 January 2027: only a pull request that touches a tier 1
+# path uses GitHub Actions. Every other change is tested on the Mac mini before it is pushed and merged.
+# The paths are the Founder's lines in CODEOWNERS and the fixed tier 1 paths. Change both together.
 on:
   push:
     branches: [main]
+    paths:
+      - 'CODEOWNERS'
+      - '.github/**'
+      - '.githooks/**'
   pull_request:
     branches: [main]
+    paths:
+      - 'CODEOWNERS'
+      - '.github/**'
+      - '.githooks/**'
 
 # Cancel older runs on the same ref.
 concurrency:
